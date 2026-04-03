@@ -1,4 +1,5 @@
 {
+    "name": "school-management",
     "private": true,
     "type": "module",
     "scripts": {
