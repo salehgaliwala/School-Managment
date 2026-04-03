@@ -8,9 +8,6 @@ use App\Models\AcademicYear;
 
 class AcademicYearService extends BaseService
 {
-    /** @var AcademicYearRepository */
-    protected BaseRepository $repository;
-
     public function __construct(AcademicYearRepository $repository)
     {
         parent::__construct($repository);
